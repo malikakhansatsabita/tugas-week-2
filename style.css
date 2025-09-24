@@ -1,14 +1,28 @@
 body {
   font-family: "Times New Roman", Times, serif;
-  margin: 40px;
+  margin: 40px auto;
   background: #f7adad;
   color: #ffffff;
-
+  max-width: 800px;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 0 10px rgb(0,0,0,0.1);
 }
 
 h3{
-background: #a5b5be;
+background: #9ed8fa;
 }
+
+.card{ 
+    background:rgb(255, 152, 152);
+    padding: 10px;
+    margin: 10px;
+    width: auto;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 3px 7px rgba(255, 216, 216, 0.1);
+    text-align: justify;
+ }
 
 .profile {
   margin-bottom: 20px;
@@ -29,7 +43,7 @@ h3, p, b, i {
 font-family: "Times New Roman", Times, serif;
 color: white;         
 padding: 5px 10px;     
-text-align: left;     
+text-align: left;    
 }
 
 h1 {
@@ -39,4 +53,5 @@ margin: 0;
 p {
 margin: 5px 0 0 0; 
 }
+
 
